@@ -1,0 +1,36 @@
+{
+  "name": "credit-karma-a2a-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:full": "next dev -p 3091",
+    "dev:network": "node scripts/start-network-dev.js",
+    "share": "node scripts/share-tunnel.js",
+    "record-demo": "node scripts/record-demo-gif.js",
+    "build": "next build",
+    "build:static": "BUILD_STATIC=1 next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "next": "14.2.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.13.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "localtunnel": "^2.0.2",
+    "gifenc": "^1.0.3",
+    "playwright": "^1.49.0",
+    "sharp": "^0.33.5",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3"
+  }
+}
